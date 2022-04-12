@@ -18,3 +18,6 @@
 * A logged-in user can follow other users and artists.
 * A logged-in user can unfollow other users and artists. 
 * A logged-in user can see playlists other users have created.
+
+## Search
+* Any user can search for songs, users, and artists in the database.
